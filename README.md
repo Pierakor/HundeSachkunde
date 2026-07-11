@@ -1,6 +1,6 @@
 # Sachkundenachweis Hund – Prüfungssimulator
 
-Interaktiver Lern- und Prüfungssimulator für den **Sachkundenachweis Hund** gemäß LSA 38-2009 (Sachsen-Anhalt).
+Interaktiver Lern- und Prüfungssimulator für den **Sachkundenachweis Hund** gemäß Hundegesetz Sachsen-Anhalt (HundeG LSA).
 
 **Live:** https://pierakor.github.io/HundeSachkunde/
 
@@ -26,7 +26,7 @@ Interaktiver Lern- und Prüfungssimulator für den **Sachkundenachweis Hund** ge
 | 6 | Lerntheorie & Erziehung |
 | 7 | Hund & Recht |
 
-Grundlage: *Fragenkatalog MBl. LSA 38-2009*
+Grundlage: *Fragenkatalog gemäß MBl. LSA 38-2009 (Bekanntmachung zum HundeG LSA)*
 
 ## Lokale Nutzung
 

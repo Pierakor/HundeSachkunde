@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-An interactive exam simulator for the German **Sachkundenachweis Hund** (dog ownership competency certificate) required under LSA 38-2009 in Saxony-Anhalt. The UI and all content are in German.
+An interactive exam simulator for the German **Sachkundenachweis Hund** (dog ownership competency certificate) required under the Hundegesetz Sachsen-Anhalt (HundeG LSA); the official question catalog was published in MBl. LSA 38-2009. The UI and all content are in German.
 
 ## Running the App
 
